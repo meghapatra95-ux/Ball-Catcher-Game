@@ -1,0 +1,572 @@
+/* ===== RESET & BASE STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Blue & Black Theme */
+    --primary-blue: #1a73e8;
+    --primary-dark: #0d47a1;
+    --secondary-blue: #4285f4;
+    --accent-blue: #64b5f6;
+    --dark-bg: #0a192f;
+    --dark-card: #112240;
+    --light-text: #e6f1ff;
+    --gray-text: #8892b0;
+    --border-color: #233554;
+    --gradient-primary: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+    --gradient-dark: linear-gradient(135deg, #0a192f 0%, #112240 100%);
+    --gradient-accent: linear-gradient(135deg, #64b5f6 0%, #42a5f5 100%);
+}
+
+body {
+    background: var(--dark-bg);
+    color: var(--light-text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== NAVIGATION BAR ===== */
+.navbar {
+    background: rgba(10, 25, 47, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: var(--accent-blue) !important;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand:hover {
+    color: var(--primary-blue) !important;
+}
+
+.navbar-nav .nav-link {
+    color: var(--light-text) !important;
+    font-weight: 500;
+    margin: 0 0.5rem;
+    padding: 0.5rem 1rem !important;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    background: rgba(26, 115, 232, 0.1);
+    color: var(--accent-blue) !important;
+}
+
+.navbar-nav .nav-link.active {
+    background: rgba(26, 115, 232, 0.2);
+    color: var(--primary-blue) !important;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: var(--gradient-dark);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 60%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(26, 115, 232, 0.1) 0%, transparent 70%);
+    transform: rotate(45deg);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, var(--light-text) 0%, var(--accent-blue) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--gray-text);
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-primary {
+    background: var(--gradient-primary);
+    color: white;
+    box-shadow: 0 4px 15px rgba(26, 115, 232, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(26, 115, 232, 0.4);
+    background: linear-gradient(135deg, #0d47a1 0%, #1a73e8 100%);
+}
+
+.btn-outline-secondary {
+    background: transparent;
+    border: 2px solid var(--border-color);
+    color: var(--light-text);
+}
+
+.btn-outline-secondary:hover {
+    background: rgba(100, 181, 246, 0.1);
+    border-color: var(--accent-blue);
+    color: var(--accent-blue);
+    transform: translateY(-2px);
+}
+
+.btn-lg {
+    padding: 1rem 2.5rem;
+    font-size: 1.125rem;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: var(--primary-blue);
+}
+
+.card-header {
+    background: var(--gradient-primary);
+    color: white;
+    border: none;
+    padding: 1.5rem;
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+/* ===== FEATURE BOXES ===== */
+.feature-box {
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    border-color: var(--primary-blue);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ===== GAME PREVIEW ===== */
+.game-preview {
+    background: var(--dark-card);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.game-preview:hover {
+    border-color: var(--primary-blue);
+    box-shadow: 0 15px 40px rgba(26, 115, 232, 0.2);
+}
+
+/* ===== GAME FEED ===== */
+.game-feed {
+    border: 3px solid var(--primary-blue);
+    border-radius: 12px;
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 8px 25px rgba(26, 115, 232, 0.2);
+    transition: all 0.3s ease;
+}
+
+.game-feed:hover {
+    transform: scale(1.01);
+}
+
+/* ===== ALERTS ===== */
+.alert {
+    border: none;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.alert-primary {
+    background: rgba(26, 115, 232, 0.1);
+    border-left: 4px solid var(--primary-blue);
+    color: var(--accent-blue);
+}
+
+.alert-warning {
+    background: rgba(255, 152, 0, 0.1);
+    border-left: 4px solid #ff9800;
+    color: #ffcc80;
+}
+
+.alert-secondary {
+    background: rgba(136, 146, 176, 0.1);
+    border-left: 4px solid var(--gray-text);
+    color: var(--gray-text);
+}
+
+.alert-info {
+    background: rgba(100, 181, 246, 0.1);
+    border-left: 4px solid var(--accent-blue);
+    color: var(--accent-blue);
+}
+
+/* ===== FORMS ===== */
+.form-control {
+    background: var(--dark-card);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--light-text);
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background: var(--dark-card);
+    border-color: var(--primary-blue);
+    color: var(--light-text);
+    box-shadow: 0 0 0 0.2rem rgba(26, 115, 232, 0.25);
+}
+
+.form-label {
+    color: var(--light-text);
+    font-weight: 500;
+}
+
+/* ===== LISTS ===== */
+.list-group-item {
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    color: var(--light-text);
+    padding: 1rem 1.25rem;
+    transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+    background: rgba(26, 115, 232, 0.1);
+    border-color: var(--primary-blue);
+}
+
+.list-group-item:first-child {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.list-group-item:last-child {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: var(--dark-card);
+    border-top: 1px solid var(--border-color);
+    color: var(--gray-text);
+    padding: 3rem 0 2rem;
+    margin-top: 4rem;
+}
+
+footer p {
+    color: var(--gray-text);
+    margin-bottom: 0;
+}
+
+/* ===== TEXT COLORS ===== */
+.text-light {
+    color: var(--light-text) !important;
+}
+
+.text-primary {
+    color: var(--primary-blue) !important;
+}
+
+.text-muted {
+    color: var(--gray-text) !important;
+}
+
+.text-accent {
+    color: var(--accent-blue) !important;
+}
+
+/* ===== SECTIONS ===== */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, var(--light-text) 0%, var(--accent-blue) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.section-subtitle {
+    color: var(--gray-text);
+    font-size: 1.125rem;
+    margin-bottom: 3rem;
+}
+
+/* ===== GAME STATS ===== */
+.game-stats {
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.game-stats:hover {
+    border-color: var(--primary-blue);
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    color: var(--gray-text);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ===== BALL TYPES ===== */
+.ball-type-card {
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.ball-type-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-blue);
+}
+
+.ball-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.ball-name {
+    color: var(--light-text);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.ball-description {
+    color: var(--gray-text);
+    font-size: 0.875rem;
+}
+
+/* ===== TECHNOLOGY STACK ===== */
+.tech-stack {
+    background: rgba(26, 115, 232, 0.05);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.tech-stack:hover {
+    background: rgba(26, 115, 232, 0.1);
+    border-color: var(--primary-blue);
+}
+
+.tech-icon {
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+    margin-bottom: 1rem;
+}
+
+.tech-name {
+    color: var(--light-text);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .feature-box,
+    .game-stats,
+    .ball-type-card {
+        padding: 1.5rem;
+    }
+    
+    .navbar-nav .nav-link {
+        margin: 0.25rem 0;
+        text-align: center;
+    }
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* ===== CUSTOM SCROLLBAR ===== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-card);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-blue);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+}
+
+/* ===== BADGES ===== */
+.badge {
+    background: var(--gradient-primary);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress {
+    background: var(--dark-card);
+    border-radius: 10px;
+    overflow: hidden;
+    height: 8px;
+}
+
+.progress-bar {
+    background: var(--gradient-primary);
+    border-radius: 10px;
+}
+
+/* ===== ACCORDION ===== */
+.accordion-item {
+    background: var(--dark-card);
+    border: 1px solid var(--border-color);
+    color: var(--light-text);
+}
+
+.accordion-button {
+    background: var(--dark-card);
+    color: var(--light-text);
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    background: rgba(26, 115, 232, 0.1);
+    color: var(--primary-blue);
+    border-bottom: 1px solid var(--primary-blue);
+}
+
+.accordion-body {
+    color: var(--gray-text);
+}
+
+/* ===== SEPARATOR ===== */
+.separator {
+    height: 2px;
+    background: var(--border-color);
+    margin: 3rem 0;
+    position: relative;
+}
+
+.separator::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 2px;
+    background: var(--primary-blue);
+}

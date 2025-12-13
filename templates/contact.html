@@ -1,0 +1,406 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - Palm Catch Game{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section py-5">
+    <div class="container py-5">
+        <div class="row py-5">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="hero-title mb-4">Contact Us</h1>
+                <p class="hero-subtitle">Have questions, feedback, or need support? We're here to help you make the most of your Palm Catch experience.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Content -->
+<section class="py-5">
+    <div class="container py-5">
+        <div class="row g-5">
+            <!-- Contact Form -->
+            <div class="col-lg-8">
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="mb-0"><i class="fas fa-envelope me-2"></i>Send us a Message</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="contactForm">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label">Your Name</label>
+                                        <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="mb-3">
+                                        <label for="subject" class="form-label">Subject</label>
+                                        <select class="form-control" id="subject" required>
+                                            <option value="" disabled selected>Select a topic</option>
+                                            <option value="technical">Technical Support</option>
+                                            <option value="feedback">Game Feedback</option>
+                                            <option value="bug">Bug Report</option>
+                                            <option value="feature">Feature Request</option>
+                                            <option value="partnership">Partnership Inquiry</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="mb-3">
+                                        <label for="message" class="form-label">Your Message</label>
+                                        <textarea class="form-control" id="message" rows="6" placeholder="Tell us what's on your mind..." required></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check mb-4">
+                                        <input class="form-check-input" type="checkbox" id="privacyCheck" required>
+                                        <label class="form-check-label text-muted" for="privacyCheck">
+                                            I agree to the <a href="#" class="text-primary">Privacy Policy</a> and allow Palm Catch to contact me regarding my inquiry.
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-lg-4">
+                <!-- Contact Details -->
+                <div class="card mb-4 fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-info-circle me-2"></i>Contact Information</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="icon-circle bg-primary bg-opacity-10 text-primary me-3">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-1">Location</h6>
+                                <p class="text-muted mb-0 small">Newtown, Kolkata</p>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="icon-circle bg-primary bg-opacity-10 text-primary me-3">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-1">Email</h6>
+                                <p class="text-muted mb-0 small">support@palmcatch.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-start">
+                            <div class="icon-circle bg-primary bg-opacity-10 text-primary me-3">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-1">Response Time</h6>
+                                <p class="text-muted mb-0 small">Typically within 24-48 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Support Guide -->
+                <div class="card mb-4 fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-headset me-2"></i>Quick Support Guide</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="accordion" id="supportAccordion">
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cameraIssue">
+                                        <i class="fas fa-camera me-2"></i>Camera Not Working?
+                                    </button>
+                                </h6>
+                                <div id="cameraIssue" class="accordion-collapse collapse" data-bs-parent="#supportAccordion">
+                                    <div class="accordion-body">
+                                        <p class="small mb-2">1. Check browser permissions</p>
+                                        <p class="small mb-2">2. Ensure no other app is using camera</p>
+                                        <p class="small mb-0">3. Try refreshing the page</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#handTracking">
+                                        <i class="fas fa-hand-paper me-2"></i>Hand Detection Issues
+                                    </button>
+                                </h6>
+                                <div id="handTracking" class="accordion-collapse collapse" data-bs-parent="#supportAccordion">
+                                    <div class="accordion-body">
+                                        <p class="small mb-2">• Ensure good lighting conditions</p>
+                                        <p class="small mb-2">• Keep hand within camera frame</p>
+                                        <p class="small mb-0">• Use plain background for better detection</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#performance">
+                                        <i class="fas fa-tachometer-alt me-2"></i>Performance Problems
+                                    </button>
+                                </h6>
+                                <div id="performance" class="accordion-collapse collapse" data-bs-parent="#supportAccordion">
+                                    <div class="accordion-body">
+                                        <p class="small mb-2">• Close other browser tabs</p>
+                                        <p class="small mb-2">• Update to latest browser version</p>
+                                        <p class="small mb-0">• Check internet connection stability</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Community -->
+                <div class="card fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-users me-2"></i>Join Our Community</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="text-muted small mb-3">Connect with other players and stay updated:</p>
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <a href="#" class="btn btn-outline-secondary w-100">
+                                    <i class="fab fa-discord me-2"></i>Discord
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href="#" class="btn btn-outline-secondary w-100">
+                                    <i class="fab fa-reddit me-2"></i>Reddit
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href="#" class="btn btn-outline-secondary w-100">
+                                    <i class="fab fa-twitter me-2"></i>Twitter
+                                </a>
+                            </div>
+                            <div class="col-6">
+                                <a href="#" class="btn btn-outline-secondary w-100">
+                                    <i class="fab fa-github me-2"></i>GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="card-header">
+                        <h3 class="mb-0"><i class="fas fa-question-circle me-2"></i>Frequently Asked Questions</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                        Do I need to install anything to play?
+                                    </button>
+                                </h6>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        <p class="text-muted">No, Palm Catch runs entirely in your browser. You just need a webcam and internet connection. No downloads or installations are required.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                        Is my camera data secure?
+                                    </button>
+                                </h6>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        <p class="text-muted">Yes, absolutely. All camera processing happens locally in your browser. We don't store or transmit your video data to any servers. Your privacy is our top priority.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                        What browsers are supported?
+                                    </button>
+                                </h6>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        <p class="text-muted">Palm Catch works on Chrome, Firefox, Edge, and Safari. Chrome is recommended for best performance and hand tracking accuracy due to its advanced WebRTC capabilities.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                        Can I play on mobile devices?
+                                    </button>
+                                </h6>
+                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        <p class="text-muted">Currently, Palm Catch is optimized for desktop browsers with webcams. Mobile support is in development and will be available in future updates.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                        Is the game completely free?
+                                    </button>
+                                </h6>
+                                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        <p class="text-muted">Yes, Palm Catch is completely free to play. There are no hidden fees, subscriptions, or in-app purchases. We believe in providing accessible gaming experiences for everyone.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Support Status -->
+<section class="py-5 bg-dark-card">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary mb-3">SUPPORT</span>
+            <h2 class="section-title">Support & Resources</h2>
+            <p class="section-subtitle">Everything you need for the best gaming experience</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-4 fade-in-up">
+                <div class="feature-box h-100">
+                    <div class="feature-icon">📚</div>
+                    <h3 class="text-light mb-3">Documentation</h3>
+                    <p class="text-muted">Comprehensive guides, tutorials, and API documentation for developers and users.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-4 fade-in-up" style="animation-delay: 0.1s;">
+                <div class="feature-box h-100">
+                    <div class="feature-icon">🛠️</div>
+                    <h3 class="text-light mb-3">Troubleshooting</h3>
+                    <p class="text-muted">Step-by-step solutions for common issues and technical problems.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-4 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="feature-box h-100">
+                    <div class="feature-icon">💡</div>
+                    <h3 class="text-light mb-3">Tips & Tricks</h3>
+                    <p class="text-muted">Advanced strategies and techniques to improve your gameplay and scores.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('contactForm');
+    
+    if (form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Show loading state
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Sending...';
+            submitBtn.disabled = true;
+            
+            // Simulate form submission
+            setTimeout(() => {
+                // Show success message
+                showNotification('Message sent successfully! We\'ll get back to you within 24-48 hours.', 'success');
+                
+                // Reset form
+                form.reset();
+                
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 1500);
+        });
+    }
+    
+    function showNotification(message, type = 'info') {
+        const notification = document.createElement('div');
+        notification.className = `alert alert-${type} alert-dismissible fade show position-fixed`;
+        notification.style.cssText = `
+            top: 100px;
+            right: 20px;
+            z-index: 1050;
+            min-width: 300px;
+        `;
+        
+        const icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+        notification.innerHTML = `
+            <div class="d-flex align-items-center">
+                <i class="fas ${icon} me-2"></i>
+                <span>${message}</span>
+                <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert"></button>
+            </div>
+        `;
+        
+        document.body.appendChild(notification);
+        
+        setTimeout(() => {
+            if (notification.parentNode) {
+                notification.remove();
+            }
+        }, 5000);
+    }
+});
+</script>
+
+<style>
+.icon-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+</style>
+{% endblock %}

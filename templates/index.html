@@ -1,0 +1,286 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Palm Catch Game{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section py-5">
+    <div class="container py-5">
+        <div class="row align-items-center py-5">
+            <div class="col-lg-6 fade-in-up">
+                <span class="badge bg-primary mb-3">NEW RELEASE</span>
+                <h1 class="hero-title mb-4">Revolutionize Your Gaming Experience</h1>
+                <p class="hero-subtitle mb-4">Control the game with natural hand gestures using cutting-edge computer vision technology. No controllers, no downloads - just pure, immersive gameplay.</p>
+                
+                <div class="d-flex flex-wrap gap-3 mb-5">
+                    <a href="{{ url_for('game') }}" class="btn btn-primary btn-lg">
+                        <i class="fas fa-play me-2"></i>Start Playing Free
+                    </a>
+                    <a href="#features" class="btn btn-outline-secondary btn-lg">
+                        <i class="fas fa-star me-2"></i>Explore Features
+                    </a>
+                </div>
+                
+                <!-- Quick Stats -->
+                <div class="row g-4">
+                    <div class="col-4">
+                        <div class="game-stats">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">Active Players</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="game-stats">
+                            <div class="stat-number">99%</div>
+                            <div class="stat-label">Accuracy</div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="game-stats">
+                            <div class="stat-number">60</div>
+                            <div class="stat-label">FPS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mt-5 mt-lg-0 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="game-preview">
+                    <div class="position-relative" style="height: 400px; background: linear-gradient(135deg, #0a192f 0%, #112240 100%); border-radius: 10px; overflow: hidden;">
+                        <div class="position-absolute top-50 start-50 translate-middle text-center p-4">
+                            <div style="font-size: 5rem; color: #1a73e8;">🕸️</div>
+                            <h3 class="mt-3 text-light">Live Hand Tracking</h3>
+                            <p class="text-accent mb-0">Real-time gesture recognition</p>
+                            <p class="text-muted mt-2">Move your hand to control the game</p>
+                        </div>
+                        
+                        <!-- Animated elements -->
+                        <div class="position-absolute" style="top: 30%; left: 30%; animation: float 3s ease-in-out infinite;">
+                            <div class="ball-icon" style="color: #ff5252;">🔴</div>
+                        </div>
+                        <div class="position-absolute" style="top: 50%; right: 30%; animation: float 3s ease-in-out infinite 0.5s;">
+                            <div class="ball-icon" style="color: #ffeb3b;">🟡</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works -->
+<section class="py-5">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary mb-3">GET STARTED</span>
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Simple setup, instant gameplay</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-4 fade-in-up">
+                <div class="feature-box">
+                    <div class="feature-icon">🎥</div>
+                    <h3 class="text-light mb-3">1. Camera Setup</h3>
+                    <p class="text-muted">Grant camera access and ensure good lighting. The system works best with a clear background.</p>
+                </div>
+            </div>
+            <div class="col-md-4 fade-in-up" style="animation-delay: 0.1s;">
+                <div class="feature-box">
+                    <div class="feature-icon">👋</div>
+                    <h3 class="text-light mb-3">2. Hand Detection</h3>
+                    <p class="text-muted">Show your hand to activate the spider web. Our AI instantly recognizes your hand movements.</p>
+                </div>
+            </div>
+            <div class="col-md-4 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="feature-box">
+                    <div class="feature-icon">🎮</div>
+                    <h3 class="text-light mb-3">3. Start Playing</h3>
+                    <p class="text-muted">Control the web with hand movements. Catch balls, avoid bombs, and score high!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="py-5 bg-dark-card">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary mb-3">FEATURES</span>
+            <h2 class="section-title">Why Choose Palm Catch?</h2>
+            <p class="section-subtitle">Experience the future of interactive gaming</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-6 fade-in-up">
+                <div class="feature-box">
+                    <div class="feature-icon">🤖</div>
+                    <h3 class="text-light mb-3">AI-Powered Tracking</h3>
+                    <p class="text-muted">Advanced computer vision algorithms provide precise hand detection and smooth tracking. Real-time processing ensures responsive gameplay.</p>
+                </div>
+            </div>
+            <div class="col-md-6 fade-in-up" style="animation-delay: 0.1s;">
+                <div class="feature-box">
+                    <div class="feature-icon">🎯</div>
+                    <h3 class="text-light mb-3">Multiple Game Modes</h3>
+                    <p class="text-muted">Challenge yourself with various ball types, difficulty levels, and speed settings. Each game session offers unique challenges.</p>
+                </div>
+            </div>
+            <div class="col-md-6 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="feature-box">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="text-light mb-3">Performance Analytics</h3>
+                    <p class="text-muted">Track your progress with detailed statistics, high scores, and performance metrics. Improve your skills with real-time feedback.</p>
+                </div>
+            </div>
+            <div class="col-md-6 fade-in-up" style="animation-delay: 0.3s;">
+                <div class="feature-box">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="text-light mb-3">Privacy First</h3>
+                    <p class="text-muted">All processing happens locally in your browser. No video data is stored or transmitted to external servers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Game Elements -->
+<section class="py-5">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary mb-3">GAME ELEMENTS</span>
+            <h2 class="section-title">Ball Types & Challenges</h2>
+            <p class="section-subtitle">Different challenges for endless entertainment</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-3 fade-in-up">
+                <div class="ball-type-card">
+                    <div class="ball-icon" style="color: #ff5252;">🔴</div>
+                    <h4 class="ball-name">Standard Balls</h4>
+                    <p class="ball-description">10 points each - Build your foundation score with these basic challenges.</p>
+                </div>
+            </div>
+            <div class="col-md-3 fade-in-up" style="animation-delay: 0.1s;">
+                <div class="ball-type-card">
+                    <div class="ball-icon" style="color: #ffeb3b;">🟡</div>
+                    <h4 class="ball-name">Bonus Balls</h4>
+                    <p class="ball-description">25 points each - Special rewards for skilled catching and timing.</p>
+                </div>
+            </div>
+            <div class="col-md-3 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="ball-type-card">
+                    <div class="ball-icon" style="color: #9e9e9e;">⚫</div>
+                    <h4 class="ball-name">Bomb Balls</h4>
+                    <p class="ball-description">Avoid these - They cost you one life if caught. Stay alert!</p>
+                </div>
+            </div>
+            <div class="col-md-3 fade-in-up" style="animation-delay: 0.3s;">
+                <div class="ball-type-card">
+                    <div class="ball-icon" style="color: #448aff;">🔵</div>
+                    <h4 class="ball-name">Speed Balls</h4>
+                    <p class="ball-description">Fast challenge - Extra speed requires quick reflexes and precision.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Technology Stack -->
+<section class="py-5 bg-dark-card">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary mb-3">TECHNOLOGY</span>
+            <h2 class="section-title">Built With Modern Tech</h2>
+            <p class="section-subtitle">Powered by cutting-edge technologies</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-3 fade-in-up">
+                <div class="tech-stack">
+                    <div class="tech-icon"><i class="fas fa-camera"></i></div>
+                    <h4 class="tech-name">OpenCV</h4>
+                    <p class="text-muted small">Real-time computer vision</p>
+                </div>
+            </div>
+            <div class="col-md-3 fade-in-up" style="animation-delay: 0.1s;">
+                <div class="tech-stack">
+                    <div class="tech-icon"><i class="fas fa-hand-paper"></i></div>
+                    <h4 class="tech-name">MediaPipe</h4>
+                    <p class="text-muted small">Advanced hand tracking</p>
+                </div>
+            </div>
+            <div class="col-md-3 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="tech-stack">
+                    <div class="tech-icon"><i class="fas fa-code"></i></div>
+                    <h4 class="tech-name">Flask</h4>
+                    <p class="text-muted small">Python web framework</p>
+                </div>
+            </div>
+            <div class="col-md-3 fade-in-up" style="animation-delay: 0.3s;">
+                <div class="tech-stack">
+                    <div class="tech-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h4 class="tech-name">Bootstrap 5</h4>
+                    <p class="text-muted small">Responsive UI design</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5">
+    <div class="container py-5">
+        <div class="text-center">
+            <span class="badge bg-primary mb-3">READY TO PLAY?</span>
+            <h2 class="section-title mb-4">Start Your Gaming Journey Today</h2>
+            <p class="section-subtitle mb-4">Join thousands of players experiencing the future of gesture-controlled gaming</p>
+            
+            <div class="d-flex flex-wrap gap-3 justify-content-center mb-4">
+                <a href="{{ url_for('game') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-gamepad me-2"></i>Play Game Free
+                </a>
+                <a href="{{ url_for('about') }}" class="btn btn-outline-secondary btn-lg">
+                    <i class="fas fa-book me-2"></i>Learn More
+                </a>
+            </div>
+            
+            <div class="row g-4 justify-content-center mt-4">
+                <div class="col-md-4">
+                    <div class="alert alert-info">
+                        <i class="fas fa-shield-alt me-2"></i>
+                        <strong>Privacy Safe</strong>
+                        <p class="mb-0 small">All processing happens locally</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="alert alert-info">
+                        <i class="fas fa-bolt me-2"></i>
+                        <strong>No Downloads</strong>
+                        <p class="mb-0 small">Play directly in your browser</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="alert alert-info">
+                        <i class="fas fa-globe me-2"></i>
+                        <strong>Cross-Platform</strong>
+                        <p class="mb-0 small">Works on all modern browsers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.bg-dark-card {
+    background: var(--dark-card);
+}
+</style>
+{% endblock %}
